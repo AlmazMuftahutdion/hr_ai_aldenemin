@@ -1,0 +1,10 @@
+.env
+*.log
+__pycache__/
+bin/
+obj/
+backup/
+transfer/
+
+# Дамп с учётными записями и рабочими данными не публикуется.
+data/*.sql

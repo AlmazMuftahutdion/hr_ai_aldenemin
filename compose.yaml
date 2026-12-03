@@ -1,0 +1,60 @@
+name: hr-ai-commercial
+
+services:
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: hr_ai_commercial
+      MYSQL_USER: hr_app
+      MYSQL_PASSWORD: ${MYSQL_APP_PASSWORD:?Run Docker/Initialize-Docker.ps1 first}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Run Docker/Initialize-Docker.ps1 first}
+    ports:
+      - "127.0.0.1:${HR_MYSQL_PORT:-3307}:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./Database/hr_ai.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysql -h 127.0.0.1 -u\"$$MYSQL_USER\" -p\"$$MYSQL_PASSWORD\" -N -B -e 'SELECT 1' \"$$MYSQL_DATABASE\" >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 30s
+
+  ml:
+    build: ./ML
+    restart: unless-stopped
+    environment:
+      HR_ML_BIND: 0.0.0.0
+    expose:
+      - "5090"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5090/health', timeout=2).close()"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 15s
+
+  api:
+    build: ./API
+    restart: unless-stopped
+    environment:
+      Urls: http://0.0.0.0:8080
+      MySql__Host: db
+      MySql__Port: "3306"
+      MySql__Database: hr_ai_commercial
+      MySql__User: hr_app
+      HR_MYSQL_PASSWORD: ${MYSQL_APP_PASSWORD:?Run Docker/Initialize-Docker.ps1 first}
+      HR_ML_URL: http://ml:5090
+      HR_PUBLIC_ORIGIN: ${HR_PUBLIC_ORIGIN:-http://localhost:5080}
+      HR_YOOKASSA_TEST: "false"
+    ports:
+      - "127.0.0.1:${HR_HTTP_PORT:-5080}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+      ml:
+        condition: service_healthy
+
+volumes:
+  db_data:

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HR AI — Вакансии</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <span class="mark">H</span>
+        <div>HR AI</div>
+      </div>
+      <nav aria-label="Разделы">
+        <button class="nav active" id="home" type="button">Вакансии</button>
+          <a class="nav" href="settings.html">Настройки</a>
+        <a class="nav" href="account.html">Аккаунт и подписка</a>
+      </nav>
+      <a class="nav sidebar-bottom" id="account-summary" href="account.html">Аккаунт</a>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <h1>Вакансии</h1>
+          <p class="muted">Добавьте вакансию вручную или через расширение Chrome.</p>
+        </div>
+        <button id="manual" class="primary" type="button">Добавить вакансию</button>
+      </header>
+      <div class="service-status" id="service-status" role="status">Проверяем сервис…</div>
+      <div id="message" role="status"></div>
+      <dialog id="vacancy-dialog">
+        <form id="vacancy-form">
+          <h2>Новая вакансия</h2>
+          <label>
+            Название
+            <input name="title" required maxlength="300" />
+          </label>
+          <label>
+            Компания
+            <input name="company" />
+          </label>
+          <div class="meta">
+            <label>
+              Зарплата
+              <input name="salary" />
+            </label>
+            <label>
+              Опыт
+              <input name="experience" />
+            </label>
+            <label>
+              Местоположение
+              <input name="location" />
+            </label>
+            <label>
+              Ссылка на вакансию
+              <input name="url" type="url" />
+            </label>
+          </div>
+          <label>
+            Навыки через запятую
+            <input name="skills" />
+          </label>
+          <label>
+            Описание вакансии
+            <textarea name="description" required maxlength="60000" rows="8"></textarea>
+          </label>
+          <div class="actions">
+            <button type="button" class="secondary" id="cancel-manual">Отмена</button>
+            <button class="primary" type="submit">Сохранить и проанализировать</button>
+          </div>
+        </form>
+      </dialog>
+      <div class="workspace">
+        <section class="panel library">
+          <div class="panel-head">
+            <h2>Список</h2>
+            <span class="count" id="count">0</span>
+          </div>
+          <select id="status-filter" aria-label="Статус вакансии">
+            <option value="all">Все статусы</option>
+            <option value="open">Открытые</option>
+            <option value="paused">На паузе</option>
+            <option value="closed">Закрытые</option>
+          </select>
+          <input id="search" placeholder="Поиск по названию" aria-label="Поиск по вакансиям" />
+          <div id="list"></div>
+        </section>
+        <section id="report" class="panel report" aria-label="Отчёт по вакансии"></section>
+      </div>
+    </main>
+
+    <template id="vacancy-item-template">
+      <button class="item" type="button">
+        <strong data-title></strong>
+        <small data-caption></small>
+      </button>
+    </template>
+    <template id="vacancy-empty-template">
+      <p class="muted" data-empty-text></p>
+    </template>
+    <template id="report-empty-template">
+      <div class="empty">
+        <div class="empty-icon">↗</div>
+        <h2>Выберите вакансию</h2>
+        <p>Добавьте вакансию, чтобы увидеть отчёт.</p>
+      </div>
+    </template>
+    <template id="report-template">
+      <div class="report-content">
+        <div class="report-header">
+          <div>
+            <span class="eyebrow" data-analysis-mode></span>
+            <h2 class="report-title" data-title></h2>
+            <p class="muted" data-company></p>
+          </div>
+          <button class="delete" data-delete type="button">Удалить</button>
+        </div>
+        <div class="ai-controls">
+          <label>
+            Модель
+            <select data-model aria-label="Модель анализа">
+              <option value="lite">HR AI Lite</option>
+              <option value="full">HR AI Full</option>
+            </select>
+          </label>
+          <button class="primary" data-analyze type="button">Анализировать</button>
+        </div>
+        <div class="meta">
+          <div>
+            <small>Зарплата</small>
+            <strong data-salary></strong>
+          </div>
+          <div>
+            <small>Опыт</small>
+            <strong data-experience></strong>
+          </div>
+          <div>
+            <small>Местоположение</small>
+            <strong data-location></strong>
+          </div>
+          <div>
+            <small>Дата импорта</small>
+            <strong data-created></strong>
+          </div>
+        </div>
+        <p data-source-line>
+          <a class="source" data-source-link target="_blank" rel="noopener noreferrer" hidden></a>
+          <span data-source-manual>Источник: ручной ввод</span>
+        </p>
+        <div class="brief-heading">
+          <h2 data-report-heading></h2>
+          <div class="report-actions">
+            <a class="secondary copy" data-download download>Скачать Word</a>
+            <button class="secondary copy" data-copy type="button">Копировать отчёт</button>
+          </div>
+        </div>
+        <p class="muted" data-analyze-hint hidden>
+          Запустите анализ, чтобы выделить сведения из описания.
+        </p>
+        <section class="section">
+          <h3>Навыки</h3>
+          <div class="tags" data-skills></div>
+          <p class="muted" data-no-skills hidden>Навыки не выделены.</p>
+        </section>
+        <div data-sections></div>
+        <section class="section gaps" data-gaps hidden>
+          <h3>Что уточнить</h3>
+          <ul data-gaps-list></ul>
+        </section>
+        <details data-other hidden>
+          <summary>Прочая информация</summary>
+          <ul data-other-list></ul>
+        </details>
+        <details>
+          <summary>Исходное описание</summary>
+          <pre data-description></pre>
+        </details>
+        <section class="section">
+          <h3>Работа по вакансии</h3>
+          <label>
+            Статус
+            <select data-status aria-label="Статус вакансии">
+              <option value="open">Открыта</option>
+              <option value="paused">На паузе</option>
+              <option value="closed">Закрыта</option>
+            </select>
+          </label>
+          <label>
+            Заметки
+            <textarea
+              data-notes
+              rows="4"
+              maxlength="10000"
+              placeholder="Заметки рекрутера"
+            ></textarea>
+          </label>
+          <div class="actions">
+            <button class="secondary" data-save type="button">Сохранить изменения</button>
+          </div>
+        </section>
+      </div>
+    </template>
+    <template id="report-tag-template"><span class="tag"></span></template>
+    <template id="report-section-template">
+      <section class="section">
+        <h3 data-section-title></h3>
+        <ul data-section-items></ul>
+        <details class="more" data-section-more hidden>
+          <summary data-more-count></summary>
+          <ul data-more-items></ul>
+        </details>
+      </section>
+    </template>
+    <template id="report-list-item-template"><li></li></template>
+
+    <script src="auth.js"></script>
+    <script src="domTemplates.js"></script>
+    <script src="vacancyReport.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

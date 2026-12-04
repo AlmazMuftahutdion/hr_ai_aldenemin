@@ -1,0 +1,697 @@
+﻿text,label,group
+Знание C# и .NET,skills,skills-0
+Знание Python,skills,skills-0
+Знание SQL,skills,skills-0
+Знание JavaScript,skills,skills-0
+Знание Excel,skills,skills-0
+Знание Git,skills,skills-0
+Знание Linux,skills,skills-0
+Знание REST API,skills,skills-0
+Знание Docker,skills,skills-0
+Знание Figma,skills,skills-0
+Знание 1С,skills,skills-0
+Знание английским языком,skills,skills-0
+Знание PostgreSQL,skills,skills-0
+Знание HTML и CSS,skills,skills-0
+Знание анализа данных,skills,skills-0
+Знание сетевых технологий,skills,skills-0
+Владение C# и .NET,skills,skills-1
+Владение Python,skills,skills-1
+Владение SQL,skills,skills-1
+Владение JavaScript,skills,skills-1
+Владение Excel,skills,skills-1
+Владение Git,skills,skills-1
+Владение Linux,skills,skills-1
+Владение REST API,skills,skills-1
+Владение Docker,skills,skills-1
+Владение Figma,skills,skills-1
+Владение 1С,skills,skills-1
+Владение английским языком,skills,skills-1
+Владение PostgreSQL,skills,skills-1
+Владение HTML и CSS,skills,skills-1
+Владение анализа данных,skills,skills-1
+Владение сетевых технологий,skills,skills-1
+Умение работать с C# и .NET,skills,skills-2
+Умение работать с Python,skills,skills-2
+Умение работать с SQL,skills,skills-2
+Умение работать с JavaScript,skills,skills-2
+Умение работать с Excel,skills,skills-2
+Умение работать с Git,skills,skills-2
+Умение работать с Linux,skills,skills-2
+Умение работать с REST API,skills,skills-2
+Умение работать с Docker,skills,skills-2
+Умение работать с Figma,skills,skills-2
+Умение работать с 1С,skills,skills-2
+Умение работать с английским языком,skills,skills-2
+Умение работать с PostgreSQL,skills,skills-2
+Умение работать с HTML и CSS,skills,skills-2
+Умение работать с анализа данных,skills,skills-2
+Умение работать с сетевых технологий,skills,skills-2
+Навык использования C# и .NET,skills,skills-3
+Навык использования Python,skills,skills-3
+Навык использования SQL,skills,skills-3
+Навык использования JavaScript,skills,skills-3
+Навык использования Excel,skills,skills-3
+Навык использования Git,skills,skills-3
+Навык использования Linux,skills,skills-3
+Навык использования REST API,skills,skills-3
+Навык использования Docker,skills,skills-3
+Навык использования Figma,skills,skills-3
+Навык использования 1С,skills,skills-3
+Навык использования английским языком,skills,skills-3
+Навык использования PostgreSQL,skills,skills-3
+Навык использования HTML и CSS,skills,skills-3
+Навык использования анализа данных,skills,skills-3
+Навык использования сетевых технологий,skills,skills-3
+Понимание принципов C# и .NET,skills,skills-4
+Понимание принципов Python,skills,skills-4
+Понимание принципов SQL,skills,skills-4
+Понимание принципов JavaScript,skills,skills-4
+Понимание принципов Excel,skills,skills-4
+Понимание принципов Git,skills,skills-4
+Понимание принципов Linux,skills,skills-4
+Понимание принципов REST API,skills,skills-4
+Понимание принципов Docker,skills,skills-4
+Понимание принципов Figma,skills,skills-4
+Понимание принципов 1С,skills,skills-4
+Понимание принципов английским языком,skills,skills-4
+Понимание принципов PostgreSQL,skills,skills-4
+Понимание принципов HTML и CSS,skills,skills-4
+Понимание принципов анализа данных,skills,skills-4
+Понимание принципов сетевых технологий,skills,skills-4
+Уверенное знание C# и .NET,skills,skills-5
+Уверенное знание Python,skills,skills-5
+Уверенное знание SQL,skills,skills-5
+Уверенное знание JavaScript,skills,skills-5
+Уверенное знание Excel,skills,skills-5
+Уверенное знание Git,skills,skills-5
+Уверенное знание Linux,skills,skills-5
+Уверенное знание REST API,skills,skills-5
+Уверенное знание Docker,skills,skills-5
+Уверенное знание Figma,skills,skills-5
+Уверенное знание 1С,skills,skills-5
+Уверенное знание английским языком,skills,skills-5
+Уверенное знание PostgreSQL,skills,skills-5
+Уверенное знание HTML и CSS,skills,skills-5
+Уверенное знание анализа данных,skills,skills-5
+Уверенное знание сетевых технологий,skills,skills-5
+Практические навыки C# и .NET,skills,skills-6
+Практические навыки Python,skills,skills-6
+Практические навыки SQL,skills,skills-6
+Практические навыки JavaScript,skills,skills-6
+Практические навыки Excel,skills,skills-6
+Практические навыки Git,skills,skills-6
+Практические навыки Linux,skills,skills-6
+Практические навыки REST API,skills,skills-6
+Практические навыки Docker,skills,skills-6
+Практические навыки Figma,skills,skills-6
+Практические навыки 1С,skills,skills-6
+Практические навыки английским языком,skills,skills-6
+Практические навыки PostgreSQL,skills,skills-6
+Практические навыки HTML и CSS,skills,skills-6
+Практические навыки анализа данных,skills,skills-6
+Практические навыки сетевых технологий,skills,skills-6
+Знакомство с C# и .NET,skills,skills-7
+Знакомство с Python,skills,skills-7
+Знакомство с SQL,skills,skills-7
+Знакомство с JavaScript,skills,skills-7
+Знакомство с Excel,skills,skills-7
+Знакомство с Git,skills,skills-7
+Знакомство с Linux,skills,skills-7
+Знакомство с REST API,skills,skills-7
+Знакомство с Docker,skills,skills-7
+Знакомство с Figma,skills,skills-7
+Знакомство с 1С,skills,skills-7
+Знакомство с английским языком,skills,skills-7
+Знакомство с PostgreSQL,skills,skills-7
+Знакомство с HTML и CSS,skills,skills-7
+Знакомство с анализа данных,skills,skills-7
+Знакомство с сетевых технологий,skills,skills-7
+Будет плюсом знание C# и .NET,skills,skills-8
+Будет плюсом знание Python,skills,skills-8
+Будет плюсом знание SQL,skills,skills-8
+Будет плюсом знание JavaScript,skills,skills-8
+Будет плюсом знание Excel,skills,skills-8
+Будет плюсом знание Git,skills,skills-8
+Будет плюсом знание Linux,skills,skills-8
+Будет плюсом знание REST API,skills,skills-8
+Будет плюсом знание Docker,skills,skills-8
+Будет плюсом знание Figma,skills,skills-8
+Будет плюсом знание 1С,skills,skills-8
+Будет плюсом знание английским языком,skills,skills-8
+Будет плюсом знание PostgreSQL,skills,skills-8
+Будет плюсом знание HTML и CSS,skills,skills-8
+Будет плюсом знание анализа данных,skills,skills-8
+Будет плюсом знание сетевых технологий,skills,skills-8
+Необходимые технологии: C# и .NET,skills,skills-9
+Необходимые технологии: Python,skills,skills-9
+Необходимые технологии: SQL,skills,skills-9
+Необходимые технологии: JavaScript,skills,skills-9
+Необходимые технологии: Excel,skills,skills-9
+Необходимые технологии: Git,skills,skills-9
+Необходимые технологии: Linux,skills,skills-9
+Необходимые технологии: REST API,skills,skills-9
+Необходимые технологии: Docker,skills,skills-9
+Необходимые технологии: Figma,skills,skills-9
+Необходимые технологии: 1С,skills,skills-9
+Необходимые технологии: английским языком,skills,skills-9
+Необходимые технологии: PostgreSQL,skills,skills-9
+Необходимые технологии: HTML и CSS,skills,skills-9
+Необходимые технологии: анализа данных,skills,skills-9
+Необходимые технологии: сетевых технологий,skills,skills-9
+Свободное владение C# и .NET,skills,skills-10
+Свободное владение Python,skills,skills-10
+Свободное владение SQL,skills,skills-10
+Свободное владение JavaScript,skills,skills-10
+Свободное владение Excel,skills,skills-10
+Свободное владение Git,skills,skills-10
+Свободное владение Linux,skills,skills-10
+Свободное владение REST API,skills,skills-10
+Свободное владение Docker,skills,skills-10
+Свободное владение Figma,skills,skills-10
+Свободное владение 1С,skills,skills-10
+Свободное владение английским языком,skills,skills-10
+Свободное владение PostgreSQL,skills,skills-10
+Свободное владение HTML и CSS,skills,skills-10
+Свободное владение анализа данных,skills,skills-10
+Свободное владение сетевых технологий,skills,skills-10
+Умение применять C# и .NET,skills,skills-11
+Умение применять Python,skills,skills-11
+Умение применять SQL,skills,skills-11
+Умение применять JavaScript,skills,skills-11
+Умение применять Excel,skills,skills-11
+Умение применять Git,skills,skills-11
+Умение применять Linux,skills,skills-11
+Умение применять REST API,skills,skills-11
+Умение применять Docker,skills,skills-11
+Умение применять Figma,skills,skills-11
+Умение применять 1С,skills,skills-11
+Умение применять английским языком,skills,skills-11
+Умение применять PostgreSQL,skills,skills-11
+Умение применять HTML и CSS,skills,skills-11
+Умение применять анализа данных,skills,skills-11
+Умение применять сетевых технологий,skills,skills-11
+Опыт работы от 1 года,requirements,requirements-0
+Опыт работы от 2 лет,requirements,requirements-0
+Опыт работы от 3 лет,requirements,requirements-0
+Опыт работы от 5 лет,requirements,requirements-0
+Опыт работы от 6 месяцев,requirements,requirements-0
+Опыт работы от 12 месяцев,requirements,requirements-0
+Опыт работы от 4 лет,requirements,requirements-0
+Опыт работы от 7 лет,requirements,requirements-0
+Стаж по специальности от 1 года,requirements,requirements-1
+Стаж по специальности от 2 лет,requirements,requirements-1
+Стаж по специальности от 3 лет,requirements,requirements-1
+Стаж по специальности от 5 лет,requirements,requirements-1
+Стаж по специальности от 6 месяцев,requirements,requirements-1
+Стаж по специальности от 12 месяцев,requirements,requirements-1
+Стаж по специальности от 4 лет,requirements,requirements-1
+Стаж по специальности от 7 лет,requirements,requirements-1
+Требуется опыт не менее 1 года,requirements,requirements-2
+Требуется опыт не менее 2 лет,requirements,requirements-2
+Требуется опыт не менее 3 лет,requirements,requirements-2
+Требуется опыт не менее 5 лет,requirements,requirements-2
+Требуется опыт не менее 6 месяцев,requirements,requirements-2
+Требуется опыт не менее 12 месяцев,requirements,requirements-2
+Требуется опыт не менее 4 лет,requirements,requirements-2
+Требуется опыт не менее 7 лет,requirements,requirements-2
+Коммерческий опыт от 1 года,requirements,requirements-3
+Коммерческий опыт от 2 лет,requirements,requirements-3
+Коммерческий опыт от 3 лет,requirements,requirements-3
+Коммерческий опыт от 5 лет,requirements,requirements-3
+Коммерческий опыт от 6 месяцев,requirements,requirements-3
+Коммерческий опыт от 12 месяцев,requirements,requirements-3
+Коммерческий опыт от 4 лет,requirements,requirements-3
+Коммерческий опыт от 7 лет,requirements,requirements-3
+Необходим опыт продолжительностью 1 года,requirements,requirements-4
+Необходим опыт продолжительностью 2 лет,requirements,requirements-4
+Необходим опыт продолжительностью 3 лет,requirements,requirements-4
+Необходим опыт продолжительностью 5 лет,requirements,requirements-4
+Необходим опыт продолжительностью 6 месяцев,requirements,requirements-4
+Необходим опыт продолжительностью 12 месяцев,requirements,requirements-4
+Необходим опыт продолжительностью 4 лет,requirements,requirements-4
+Необходим опыт продолжительностью 7 лет,requirements,requirements-4
+Профессиональный стаж 1 года,requirements,requirements-5
+Профессиональный стаж 2 лет,requirements,requirements-5
+Профессиональный стаж 3 лет,requirements,requirements-5
+Профессиональный стаж 5 лет,requirements,requirements-5
+Профессиональный стаж 6 месяцев,requirements,requirements-5
+Профессиональный стаж 12 месяцев,requirements,requirements-5
+Профессиональный стаж 4 лет,requirements,requirements-5
+Профессиональный стаж 7 лет,requirements,requirements-5
+"Высшее профильное образование, стаж от 1 года",requirements,requirements-6
+"Высшее профильное образование, стаж от 2 лет",requirements,requirements-6
+"Высшее профильное образование, стаж от 3 лет",requirements,requirements-6
+"Высшее профильное образование, стаж от 5 лет",requirements,requirements-6
+"Высшее профильное образование, стаж от 6 месяцев",requirements,requirements-6
+"Высшее профильное образование, стаж от 12 месяцев",requirements,requirements-6
+"Высшее профильное образование, стаж от 4 лет",requirements,requirements-6
+"Высшее профильное образование, стаж от 7 лет",requirements,requirements-6
+Опыт в аналогичной должности от 1 года,requirements,requirements-7
+Опыт в аналогичной должности от 2 лет,requirements,requirements-7
+Опыт в аналогичной должности от 3 лет,requirements,requirements-7
+Опыт в аналогичной должности от 5 лет,requirements,requirements-7
+Опыт в аналогичной должности от 6 месяцев,requirements,requirements-7
+Опыт в аналогичной должности от 12 месяцев,requirements,requirements-7
+Опыт в аналогичной должности от 4 лет,requirements,requirements-7
+Опыт в аналогичной должности от 7 лет,requirements,requirements-7
+Минимальный стаж — 1 года,requirements,requirements-8
+Минимальный стаж — 2 лет,requirements,requirements-8
+Минимальный стаж — 3 лет,requirements,requirements-8
+Минимальный стаж — 5 лет,requirements,requirements-8
+Минимальный стаж — 6 месяцев,requirements,requirements-8
+Минимальный стаж — 12 месяцев,requirements,requirements-8
+Минимальный стаж — 4 лет,requirements,requirements-8
+Минимальный стаж — 7 лет,requirements,requirements-8
+Подтверждённый опыт работы 1 года,requirements,requirements-9
+Подтверждённый опыт работы 2 лет,requirements,requirements-9
+Подтверждённый опыт работы 3 лет,requirements,requirements-9
+Подтверждённый опыт работы 5 лет,requirements,requirements-9
+Подтверждённый опыт работы 6 месяцев,requirements,requirements-9
+Подтверждённый опыт работы 12 месяцев,requirements,requirements-9
+Подтверждённый опыт работы 4 лет,requirements,requirements-9
+Подтверждённый опыт работы 7 лет,requirements,requirements-9
+Предыдущий опыт на похожей позиции — 1 года,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 2 лет,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 3 лет,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 5 лет,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 6 месяцев,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 12 месяцев,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 4 лет,requirements,requirements-10
+Предыдущий опыт на похожей позиции — 7 лет,requirements,requirements-10
+Опыт работы в команде от 1 года,requirements,requirements-11
+Опыт работы в команде от 2 лет,requirements,requirements-11
+Опыт работы в команде от 3 лет,requirements,requirements-11
+Опыт работы в команде от 5 лет,requirements,requirements-11
+Опыт работы в команде от 6 месяцев,requirements,requirements-11
+Опыт работы в команде от 12 месяцев,requirements,requirements-11
+Опыт работы в команде от 4 лет,requirements,requirements-11
+Опыт работы в команде от 7 лет,requirements,requirements-11
+Разрабатывать веб-сервисы,responsibilities,responsibilities-0
+Разрабатывать программные модули,responsibilities,responsibilities-0
+Разрабатывать интеграции с API,responsibilities,responsibilities-0
+Разрабатывать отчётные системы,responsibilities,responsibilities-0
+Разрабатывать базы данных,responsibilities,responsibilities-0
+Разрабатывать внутренние приложения,responsibilities,responsibilities-0
+Разрабатывать клиентские проекты,responsibilities,responsibilities-0
+Разрабатывать бизнес-процессы,responsibilities,responsibilities-0
+Разрабатывать технические решения,responsibilities,responsibilities-0
+Разрабатывать мобильные приложения,responsibilities,responsibilities-0
+Разрабатывать аналитические панели,responsibilities,responsibilities-0
+Разрабатывать интерфейсы,responsibilities,responsibilities-0
+Поддерживать веб-сервисы,responsibilities,responsibilities-1
+Поддерживать программные модули,responsibilities,responsibilities-1
+Поддерживать интеграции с API,responsibilities,responsibilities-1
+Поддерживать отчётные системы,responsibilities,responsibilities-1
+Поддерживать базы данных,responsibilities,responsibilities-1
+Поддерживать внутренние приложения,responsibilities,responsibilities-1
+Поддерживать клиентские проекты,responsibilities,responsibilities-1
+Поддерживать бизнес-процессы,responsibilities,responsibilities-1
+Поддерживать технические решения,responsibilities,responsibilities-1
+Поддерживать мобильные приложения,responsibilities,responsibilities-1
+Поддерживать аналитические панели,responsibilities,responsibilities-1
+Поддерживать интерфейсы,responsibilities,responsibilities-1
+Вам предстоит создавать веб-сервисы,responsibilities,responsibilities-2
+Вам предстоит создавать программные модули,responsibilities,responsibilities-2
+Вам предстоит создавать интеграции с API,responsibilities,responsibilities-2
+Вам предстоит создавать отчётные системы,responsibilities,responsibilities-2
+Вам предстоит создавать базы данных,responsibilities,responsibilities-2
+Вам предстоит создавать внутренние приложения,responsibilities,responsibilities-2
+Вам предстоит создавать клиентские проекты,responsibilities,responsibilities-2
+Вам предстоит создавать бизнес-процессы,responsibilities,responsibilities-2
+Вам предстоит создавать технические решения,responsibilities,responsibilities-2
+Вам предстоит создавать мобильные приложения,responsibilities,responsibilities-2
+Вам предстоит создавать аналитические панели,responsibilities,responsibilities-2
+Вам предстоит создавать интерфейсы,responsibilities,responsibilities-2
+Участвовать в разработке веб-сервисы,responsibilities,responsibilities-3
+Участвовать в разработке программные модули,responsibilities,responsibilities-3
+Участвовать в разработке интеграции с API,responsibilities,responsibilities-3
+Участвовать в разработке отчётные системы,responsibilities,responsibilities-3
+Участвовать в разработке базы данных,responsibilities,responsibilities-3
+Участвовать в разработке внутренние приложения,responsibilities,responsibilities-3
+Участвовать в разработке клиентские проекты,responsibilities,responsibilities-3
+Участвовать в разработке бизнес-процессы,responsibilities,responsibilities-3
+Участвовать в разработке технические решения,responsibilities,responsibilities-3
+Участвовать в разработке мобильные приложения,responsibilities,responsibilities-3
+Участвовать в разработке аналитические панели,responsibilities,responsibilities-3
+Участвовать в разработке интерфейсы,responsibilities,responsibilities-3
+Сопровождать веб-сервисы,responsibilities,responsibilities-4
+Сопровождать программные модули,responsibilities,responsibilities-4
+Сопровождать интеграции с API,responsibilities,responsibilities-4
+Сопровождать отчётные системы,responsibilities,responsibilities-4
+Сопровождать базы данных,responsibilities,responsibilities-4
+Сопровождать внутренние приложения,responsibilities,responsibilities-4
+Сопровождать клиентские проекты,responsibilities,responsibilities-4
+Сопровождать бизнес-процессы,responsibilities,responsibilities-4
+Сопровождать технические решения,responsibilities,responsibilities-4
+Сопровождать мобильные приложения,responsibilities,responsibilities-4
+Сопровождать аналитические панели,responsibilities,responsibilities-4
+Сопровождать интерфейсы,responsibilities,responsibilities-4
+Выполнять настройку веб-сервисы,responsibilities,responsibilities-5
+Выполнять настройку программные модули,responsibilities,responsibilities-5
+Выполнять настройку интеграции с API,responsibilities,responsibilities-5
+Выполнять настройку отчётные системы,responsibilities,responsibilities-5
+Выполнять настройку базы данных,responsibilities,responsibilities-5
+Выполнять настройку внутренние приложения,responsibilities,responsibilities-5
+Выполнять настройку клиентские проекты,responsibilities,responsibilities-5
+Выполнять настройку бизнес-процессы,responsibilities,responsibilities-5
+Выполнять настройку технические решения,responsibilities,responsibilities-5
+Выполнять настройку мобильные приложения,responsibilities,responsibilities-5
+Выполнять настройку аналитические панели,responsibilities,responsibilities-5
+Выполнять настройку интерфейсы,responsibilities,responsibilities-5
+Отвечать за качество веб-сервисы,responsibilities,responsibilities-6
+Отвечать за качество программные модули,responsibilities,responsibilities-6
+Отвечать за качество интеграции с API,responsibilities,responsibilities-6
+Отвечать за качество отчётные системы,responsibilities,responsibilities-6
+Отвечать за качество базы данных,responsibilities,responsibilities-6
+Отвечать за качество внутренние приложения,responsibilities,responsibilities-6
+Отвечать за качество клиентские проекты,responsibilities,responsibilities-6
+Отвечать за качество бизнес-процессы,responsibilities,responsibilities-6
+Отвечать за качество технические решения,responsibilities,responsibilities-6
+Отвечать за качество мобильные приложения,responsibilities,responsibilities-6
+Отвечать за качество аналитические панели,responsibilities,responsibilities-6
+Отвечать за качество интерфейсы,responsibilities,responsibilities-6
+Проектировать веб-сервисы,responsibilities,responsibilities-7
+Проектировать программные модули,responsibilities,responsibilities-7
+Проектировать интеграции с API,responsibilities,responsibilities-7
+Проектировать отчётные системы,responsibilities,responsibilities-7
+Проектировать базы данных,responsibilities,responsibilities-7
+Проектировать внутренние приложения,responsibilities,responsibilities-7
+Проектировать клиентские проекты,responsibilities,responsibilities-7
+Проектировать бизнес-процессы,responsibilities,responsibilities-7
+Проектировать технические решения,responsibilities,responsibilities-7
+Проектировать мобильные приложения,responsibilities,responsibilities-7
+Проектировать аналитические панели,responsibilities,responsibilities-7
+Проектировать интерфейсы,responsibilities,responsibilities-7
+Проводить тестирование веб-сервисы,responsibilities,responsibilities-8
+Проводить тестирование программные модули,responsibilities,responsibilities-8
+Проводить тестирование интеграции с API,responsibilities,responsibilities-8
+Проводить тестирование отчётные системы,responsibilities,responsibilities-8
+Проводить тестирование базы данных,responsibilities,responsibilities-8
+Проводить тестирование внутренние приложения,responsibilities,responsibilities-8
+Проводить тестирование клиентские проекты,responsibilities,responsibilities-8
+Проводить тестирование бизнес-процессы,responsibilities,responsibilities-8
+Проводить тестирование технические решения,responsibilities,responsibilities-8
+Проводить тестирование мобильные приложения,responsibilities,responsibilities-8
+Проводить тестирование аналитические панели,responsibilities,responsibilities-8
+Проводить тестирование интерфейсы,responsibilities,responsibilities-8
+Вести документацию для веб-сервисы,responsibilities,responsibilities-9
+Вести документацию для программные модули,responsibilities,responsibilities-9
+Вести документацию для интеграции с API,responsibilities,responsibilities-9
+Вести документацию для отчётные системы,responsibilities,responsibilities-9
+Вести документацию для базы данных,responsibilities,responsibilities-9
+Вести документацию для внутренние приложения,responsibilities,responsibilities-9
+Вести документацию для клиентские проекты,responsibilities,responsibilities-9
+Вести документацию для бизнес-процессы,responsibilities,responsibilities-9
+Вести документацию для технические решения,responsibilities,responsibilities-9
+Вести документацию для мобильные приложения,responsibilities,responsibilities-9
+Вести документацию для аналитические панели,responsibilities,responsibilities-9
+Вести документацию для интерфейсы,responsibilities,responsibilities-9
+Оптимизировать веб-сервисы,responsibilities,responsibilities-10
+Оптимизировать программные модули,responsibilities,responsibilities-10
+Оптимизировать интеграции с API,responsibilities,responsibilities-10
+Оптимизировать отчётные системы,responsibilities,responsibilities-10
+Оптимизировать базы данных,responsibilities,responsibilities-10
+Оптимизировать внутренние приложения,responsibilities,responsibilities-10
+Оптимизировать клиентские проекты,responsibilities,responsibilities-10
+Оптимизировать бизнес-процессы,responsibilities,responsibilities-10
+Оптимизировать технические решения,responsibilities,responsibilities-10
+Оптимизировать мобильные приложения,responsibilities,responsibilities-10
+Оптимизировать аналитические панели,responsibilities,responsibilities-10
+Оптимизировать интерфейсы,responsibilities,responsibilities-10
+Обеспечивать работоспособность веб-сервисы,responsibilities,responsibilities-11
+Обеспечивать работоспособность программные модули,responsibilities,responsibilities-11
+Обеспечивать работоспособность интеграции с API,responsibilities,responsibilities-11
+Обеспечивать работоспособность отчётные системы,responsibilities,responsibilities-11
+Обеспечивать работоспособность базы данных,responsibilities,responsibilities-11
+Обеспечивать работоспособность внутренние приложения,responsibilities,responsibilities-11
+Обеспечивать работоспособность клиентские проекты,responsibilities,responsibilities-11
+Обеспечивать работоспособность бизнес-процессы,responsibilities,responsibilities-11
+Обеспечивать работоспособность технические решения,responsibilities,responsibilities-11
+Обеспечивать работоспособность мобильные приложения,responsibilities,responsibilities-11
+Обеспечивать работоспособность аналитические панели,responsibilities,responsibilities-11
+Обеспечивать работоспособность интерфейсы,responsibilities,responsibilities-11
+Предлагаем гибкий график,conditions,conditions-0
+Предлагаем удалённый формат работы,conditions,conditions-0
+Предлагаем официальное трудоустройство,conditions,conditions-0
+Предлагаем оплачиваемый отпуск,conditions,conditions-0
+Предлагаем полис ДМС,conditions,conditions-0
+Предлагаем компенсацию питания,conditions,conditions-0
+Предлагаем гибридный формат,conditions,conditions-0
+Предлагаем корпоративное обучение,conditions,conditions-0
+Предлагаем ежегодную премию,conditions,conditions-0
+Предлагаем оборудованное рабочее место,conditions,conditions-0
+Предлагаем работу в офисе,conditions,conditions-0
+Предлагаем оплату проезда,conditions,conditions-0
+Мы обеспечиваем гибкий график,conditions,conditions-1
+Мы обеспечиваем удалённый формат работы,conditions,conditions-1
+Мы обеспечиваем официальное трудоустройство,conditions,conditions-1
+Мы обеспечиваем оплачиваемый отпуск,conditions,conditions-1
+Мы обеспечиваем полис ДМС,conditions,conditions-1
+Мы обеспечиваем компенсацию питания,conditions,conditions-1
+Мы обеспечиваем гибридный формат,conditions,conditions-1
+Мы обеспечиваем корпоративное обучение,conditions,conditions-1
+Мы обеспечиваем ежегодную премию,conditions,conditions-1
+Мы обеспечиваем оборудованное рабочее место,conditions,conditions-1
+Мы обеспечиваем работу в офисе,conditions,conditions-1
+Мы обеспечиваем оплату проезда,conditions,conditions-1
+Вас ждёт гибкий график,conditions,conditions-2
+Вас ждёт удалённый формат работы,conditions,conditions-2
+Вас ждёт официальное трудоустройство,conditions,conditions-2
+Вас ждёт оплачиваемый отпуск,conditions,conditions-2
+Вас ждёт полис ДМС,conditions,conditions-2
+Вас ждёт компенсацию питания,conditions,conditions-2
+Вас ждёт гибридный формат,conditions,conditions-2
+Вас ждёт корпоративное обучение,conditions,conditions-2
+Вас ждёт ежегодную премию,conditions,conditions-2
+Вас ждёт оборудованное рабочее место,conditions,conditions-2
+Вас ждёт работу в офисе,conditions,conditions-2
+Вас ждёт оплату проезда,conditions,conditions-2
+Условия работы: гибкий график,conditions,conditions-3
+Условия работы: удалённый формат работы,conditions,conditions-3
+Условия работы: официальное трудоустройство,conditions,conditions-3
+Условия работы: оплачиваемый отпуск,conditions,conditions-3
+Условия работы: полис ДМС,conditions,conditions-3
+Условия работы: компенсацию питания,conditions,conditions-3
+Условия работы: гибридный формат,conditions,conditions-3
+Условия работы: корпоративное обучение,conditions,conditions-3
+Условия работы: ежегодную премию,conditions,conditions-3
+Условия работы: оборудованное рабочее место,conditions,conditions-3
+Условия работы: работу в офисе,conditions,conditions-3
+Условия работы: оплату проезда,conditions,conditions-3
+Предоставляется гибкий график,conditions,conditions-4
+Предоставляется удалённый формат работы,conditions,conditions-4
+Предоставляется официальное трудоустройство,conditions,conditions-4
+Предоставляется оплачиваемый отпуск,conditions,conditions-4
+Предоставляется полис ДМС,conditions,conditions-4
+Предоставляется компенсацию питания,conditions,conditions-4
+Предоставляется гибридный формат,conditions,conditions-4
+Предоставляется корпоративное обучение,conditions,conditions-4
+Предоставляется ежегодную премию,conditions,conditions-4
+Предоставляется оборудованное рабочее место,conditions,conditions-4
+Предоставляется работу в офисе,conditions,conditions-4
+Предоставляется оплату проезда,conditions,conditions-4
+Компания предлагает гибкий график,conditions,conditions-5
+Компания предлагает удалённый формат работы,conditions,conditions-5
+Компания предлагает официальное трудоустройство,conditions,conditions-5
+Компания предлагает оплачиваемый отпуск,conditions,conditions-5
+Компания предлагает полис ДМС,conditions,conditions-5
+Компания предлагает компенсацию питания,conditions,conditions-5
+Компания предлагает гибридный формат,conditions,conditions-5
+Компания предлагает корпоративное обучение,conditions,conditions-5
+Компания предлагает ежегодную премию,conditions,conditions-5
+Компания предлагает оборудованное рабочее место,conditions,conditions-5
+Компания предлагает работу в офисе,conditions,conditions-5
+Компания предлагает оплату проезда,conditions,conditions-5
+Доступен гибкий график,conditions,conditions-6
+Доступен удалённый формат работы,conditions,conditions-6
+Доступен официальное трудоустройство,conditions,conditions-6
+Доступен оплачиваемый отпуск,conditions,conditions-6
+Доступен полис ДМС,conditions,conditions-6
+Доступен компенсацию питания,conditions,conditions-6
+Доступен гибридный формат,conditions,conditions-6
+Доступен корпоративное обучение,conditions,conditions-6
+Доступен ежегодную премию,conditions,conditions-6
+Доступен оборудованное рабочее место,conditions,conditions-6
+Доступен работу в офисе,conditions,conditions-6
+Доступен оплату проезда,conditions,conditions-6
+Для сотрудников предусмотрен гибкий график,conditions,conditions-7
+Для сотрудников предусмотрен удалённый формат работы,conditions,conditions-7
+Для сотрудников предусмотрен официальное трудоустройство,conditions,conditions-7
+Для сотрудников предусмотрен оплачиваемый отпуск,conditions,conditions-7
+Для сотрудников предусмотрен полис ДМС,conditions,conditions-7
+Для сотрудников предусмотрен компенсацию питания,conditions,conditions-7
+Для сотрудников предусмотрен гибридный формат,conditions,conditions-7
+Для сотрудников предусмотрен корпоративное обучение,conditions,conditions-7
+Для сотрудников предусмотрен ежегодную премию,conditions,conditions-7
+Для сотрудников предусмотрен оборудованное рабочее место,conditions,conditions-7
+Для сотрудников предусмотрен работу в офисе,conditions,conditions-7
+Для сотрудников предусмотрен оплату проезда,conditions,conditions-7
+Включено в социальный пакет: гибкий график,conditions,conditions-8
+Включено в социальный пакет: удалённый формат работы,conditions,conditions-8
+Включено в социальный пакет: официальное трудоустройство,conditions,conditions-8
+Включено в социальный пакет: оплачиваемый отпуск,conditions,conditions-8
+Включено в социальный пакет: полис ДМС,conditions,conditions-8
+Включено в социальный пакет: компенсацию питания,conditions,conditions-8
+Включено в социальный пакет: гибридный формат,conditions,conditions-8
+Включено в социальный пакет: корпоративное обучение,conditions,conditions-8
+Включено в социальный пакет: ежегодную премию,conditions,conditions-8
+Включено в социальный пакет: оборудованное рабочее место,conditions,conditions-8
+Включено в социальный пакет: работу в офисе,conditions,conditions-8
+Включено в социальный пакет: оплату проезда,conditions,conditions-8
+Оформляем гибкий график,conditions,conditions-9
+Оформляем удалённый формат работы,conditions,conditions-9
+Оформляем официальное трудоустройство,conditions,conditions-9
+Оформляем оплачиваемый отпуск,conditions,conditions-9
+Оформляем полис ДМС,conditions,conditions-9
+Оформляем компенсацию питания,conditions,conditions-9
+Оформляем гибридный формат,conditions,conditions-9
+Оформляем корпоративное обучение,conditions,conditions-9
+Оформляем ежегодную премию,conditions,conditions-9
+Оформляем оборудованное рабочее место,conditions,conditions-9
+Оформляем работу в офисе,conditions,conditions-9
+Оформляем оплату проезда,conditions,conditions-9
+Гарантируем гибкий график,conditions,conditions-10
+Гарантируем удалённый формат работы,conditions,conditions-10
+Гарантируем официальное трудоустройство,conditions,conditions-10
+Гарантируем оплачиваемый отпуск,conditions,conditions-10
+Гарантируем полис ДМС,conditions,conditions-10
+Гарантируем компенсацию питания,conditions,conditions-10
+Гарантируем гибридный формат,conditions,conditions-10
+Гарантируем корпоративное обучение,conditions,conditions-10
+Гарантируем ежегодную премию,conditions,conditions-10
+Гарантируем оборудованное рабочее место,conditions,conditions-10
+Гарантируем работу в офисе,conditions,conditions-10
+Гарантируем оплату проезда,conditions,conditions-10
+Преимущества работы: гибкий график,conditions,conditions-11
+Преимущества работы: удалённый формат работы,conditions,conditions-11
+Преимущества работы: официальное трудоустройство,conditions,conditions-11
+Преимущества работы: оплачиваемый отпуск,conditions,conditions-11
+Преимущества работы: полис ДМС,conditions,conditions-11
+Преимущества работы: компенсацию питания,conditions,conditions-11
+Преимущества работы: гибридный формат,conditions,conditions-11
+Преимущества работы: корпоративное обучение,conditions,conditions-11
+Преимущества работы: ежегодную премию,conditions,conditions-11
+Преимущества работы: оборудованное рабочее место,conditions,conditions-11
+Преимущества работы: работу в офисе,conditions,conditions-11
+Преимущества работы: оплату проезда,conditions,conditions-11
+Наша компания работает в сфере финансовых технологий,other,other-0
+Наша компания работает в сфере электронной коммерции,other,other-0
+Наша компания работает в сфере образования,other,other-0
+Наша компания работает в сфере логистики,other,other-0
+Наша компания работает в сфере розничной торговли,other,other-0
+Наша компания работает в сфере медицины,other,other-0
+Наша компания работает в сфере телекоммуникаций,other,other-0
+Наша компания работает в сфере промышленности,other,other-0
+Наша компания работает в сфере туризма,other,other-0
+Наша компания работает в сфере информационной безопасности,other,other-0
+Мы занимаемся развитием финансовых технологий,other,other-1
+Мы занимаемся развитием электронной коммерции,other,other-1
+Мы занимаемся развитием образования,other,other-1
+Мы занимаемся развитием логистики,other,other-1
+Мы занимаемся развитием розничной торговли,other,other-1
+Мы занимаемся развитием медицины,other,other-1
+Мы занимаемся развитием телекоммуникаций,other,other-1
+Мы занимаемся развитием промышленности,other,other-1
+Мы занимаемся развитием туризма,other,other-1
+Мы занимаемся развитием информационной безопасности,other,other-1
+Основное направление бизнеса — финансовых технологий,other,other-2
+Основное направление бизнеса — электронной коммерции,other,other-2
+Основное направление бизнеса — образования,other,other-2
+Основное направление бизнеса — логистики,other,other-2
+Основное направление бизнеса — розничной торговли,other,other-2
+Основное направление бизнеса — медицины,other,other-2
+Основное направление бизнеса — телекоммуникаций,other,other-2
+Основное направление бизнеса — промышленности,other,other-2
+Основное направление бизнеса — туризма,other,other-2
+Основное направление бизнеса — информационной безопасности,other,other-2
+Компания специализируется на финансовых технологий,other,other-3
+Компания специализируется на электронной коммерции,other,other-3
+Компания специализируется на образования,other,other-3
+Компания специализируется на логистики,other,other-3
+Компания специализируется на розничной торговли,other,other-3
+Компания специализируется на медицины,other,other-3
+Компания специализируется на телекоммуникаций,other,other-3
+Компания специализируется на промышленности,other,other-3
+Компания специализируется на туризма,other,other-3
+Компания специализируется на информационной безопасности,other,other-3
+Наша команда развивает рынок финансовых технологий,other,other-4
+Наша команда развивает рынок электронной коммерции,other,other-4
+Наша команда развивает рынок образования,other,other-4
+Наша команда развивает рынок логистики,other,other-4
+Наша команда развивает рынок розничной торговли,other,other-4
+Наша команда развивает рынок медицины,other,other-4
+Наша команда развивает рынок телекоммуникаций,other,other-4
+Наша команда развивает рынок промышленности,other,other-4
+Наша команда развивает рынок туризма,other,other-4
+Наша команда развивает рынок информационной безопасности,other,other-4
+Наш продукт относится к сфере финансовых технологий,other,other-5
+Наш продукт относится к сфере электронной коммерции,other,other-5
+Наш продукт относится к сфере образования,other,other-5
+Наш продукт относится к сфере логистики,other,other-5
+Наш продукт относится к сфере розничной торговли,other,other-5
+Наш продукт относится к сфере медицины,other,other-5
+Наш продукт относится к сфере телекоммуникаций,other,other-5
+Наш продукт относится к сфере промышленности,other,other-5
+Наш продукт относится к сфере туризма,other,other-5
+Наш продукт относится к сфере информационной безопасности,other,other-5
+Мы являемся поставщиком решений для финансовых технологий,other,other-6
+Мы являемся поставщиком решений для электронной коммерции,other,other-6
+Мы являемся поставщиком решений для образования,other,other-6
+Мы являемся поставщиком решений для логистики,other,other-6
+Мы являемся поставщиком решений для розничной торговли,other,other-6
+Мы являемся поставщиком решений для медицины,other,other-6
+Мы являемся поставщиком решений для телекоммуникаций,other,other-6
+Мы являемся поставщиком решений для промышленности,other,other-6
+Мы являемся поставщиком решений для туризма,other,other-6
+Мы являемся поставщиком решений для информационной безопасности,other,other-6
+Наши клиенты работают в области финансовых технологий,other,other-7
+Наши клиенты работают в области электронной коммерции,other,other-7
+Наши клиенты работают в области образования,other,other-7
+Наши клиенты работают в области логистики,other,other-7
+Наши клиенты работают в области розничной торговли,other,other-7
+Наши клиенты работают в области медицины,other,other-7
+Наши клиенты работают в области телекоммуникаций,other,other-7
+Наши клиенты работают в области промышленности,other,other-7
+Наши клиенты работают в области туризма,other,other-7
+Наши клиенты работают в области информационной безопасности,other,other-7
+История компании связана с развитием финансовых технологий,other,other-8
+История компании связана с развитием электронной коммерции,other,other-8
+История компании связана с развитием образования,other,other-8
+История компании связана с развитием логистики,other,other-8
+История компании связана с развитием розничной торговли,other,other-8
+История компании связана с развитием медицины,other,other-8
+История компании связана с развитием телекоммуникаций,other,other-8
+История компании связана с развитием промышленности,other,other-8
+История компании связана с развитием туризма,other,other-8
+История компании связана с развитием информационной безопасности,other,other-8
+Наш бизнес — это финансовых технологий,other,other-9
+Наш бизнес — это электронной коммерции,other,other-9
+Наш бизнес — это образования,other,other-9
+Наш бизнес — это логистики,other,other-9
+Наш бизнес — это розничной торговли,other,other-9
+Наш бизнес — это медицины,other,other-9
+Наш бизнес — это телекоммуникаций,other,other-9
+Наш бизнес — это промышленности,other,other-9
+Наш бизнес — это туризма,other,other-9
+Наш бизнес — это информационной безопасности,other,other-9
+На рынке финансовых технологий компания с 2015 года,other,other-10
+На рынке электронной коммерции компания с 2015 года,other,other-10
+На рынке образования компания с 2015 года,other,other-10
+На рынке логистики компания с 2015 года,other,other-10
+На рынке розничной торговли компания с 2015 года,other,other-10
+На рынке медицины компания с 2015 года,other,other-10
+На рынке телекоммуникаций компания с 2015 года,other,other-10
+На рынке промышленности компания с 2015 года,other,other-10
+На рынке туризма компания с 2015 года,other,other-10
+На рынке информационной безопасности компания с 2015 года,other,other-10
+О компании: проекты в области финансовых технологий,other,other-11
+О компании: проекты в области электронной коммерции,other,other-11
+О компании: проекты в области образования,other,other-11
+О компании: проекты в области логистики,other,other-11
+О компании: проекты в области розничной торговли,other,other-11
+О компании: проекты в области медицины,other,other-11
+О компании: проекты в области телекоммуникаций,other,other-11
+О компании: проекты в области промышленности,other,other-11
+О компании: проекты в области туризма,other,other-11
+О компании: проекты в области информационной безопасности,other,other-11

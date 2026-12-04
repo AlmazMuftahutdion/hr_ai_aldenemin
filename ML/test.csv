@@ -1,0 +1,41 @@
+﻿text,label,group
+Знание C# и ASP.NET Core.,skills,holdout-skills-0
+Свободно пользоваться таблицами Excel.,skills,holdout-skills-1
+Понимать архитектуру микросервисов.,skills,holdout-skills-2
+Опыт работы с SQL и Git.,skills,holdout-skills-3
+Умение писать запросы на PostgreSQL.,skills,holdout-skills-4
+Владение системой контроля версий.,skills,holdout-skills-5
+Навыки ведения переговоров.,skills,holdout-skills-6
+Английский язык на уровне B2.,skills,holdout-skills-7
+Высшее техническое образование.,requirements,holdout-requirements-0
+Не менее двух лет в качестве разработчика.,requirements,holdout-requirements-1
+Наличие диплома по специальности.,requirements,holdout-requirements-2
+Опыт коммерческой разработки от одного года.,requirements,holdout-requirements-3
+Стаж в сфере продаж не меньше трёх лет.,requirements,holdout-requirements-4
+Сертификат специалиста будет преимуществом.,requirements,holdout-requirements-5
+Опыт руководства командой из пяти человек.,requirements,holdout-requirements-6
+Законченное среднее профессиональное образование.,requirements,holdout-requirements-7
+Разработка REST API.,responsibilities,holdout-responsibilities-0
+Поддержка существующих сервисов.,responsibilities,holdout-responsibilities-1
+Исправление ошибок в приложении.,responsibilities,holdout-responsibilities-2
+Составлять еженедельные отчёты.,responsibilities,holdout-responsibilities-3
+Обрабатывать обращения клиентов.,responsibilities,holdout-responsibilities-4
+Проверять качество выпускаемых продуктов.,responsibilities,holdout-responsibilities-5
+Настраивать интеграцию между системами.,responsibilities,holdout-responsibilities-6
+Проводить ревью кода коллег.,responsibilities,holdout-responsibilities-7
+Удалённый формат работы.,conditions,holdout-conditions-0
+Гибкий график.,conditions,holdout-conditions-1
+Зарплата от 100 000 рублей.,conditions,holdout-conditions-2
+График 5/2 с 9 до 18.,conditions,holdout-conditions-3
+Рабочий ноутбук за счёт компании.,conditions,holdout-conditions-4
+Трудоустройство по ТК РФ.,conditions,holdout-conditions-5
+Возможность работать из дома.,conditions,holdout-conditions-6
+Ежеквартальные бонусы.,conditions,holdout-conditions-7
+Демонстрационная вакансия. Не является реальным предложением.,other,holdout-other-0
+Команда существует с 2010 года.,other,holdout-other-1
+Мы создаём платформу для онлайн-магазинов.,other,holdout-other-2
+Открываем новое направление бизнеса.,other,holdout-other-3
+Наш офис находится рядом с метро.,other,holdout-other-4
+Продуктом пользуются тысячи клиентов.,other,holdout-other-5
+Подробности о компании на корпоративном сайте.,other,holdout-other-6
+Проект стартовал в прошлом году.,other,holdout-other-7

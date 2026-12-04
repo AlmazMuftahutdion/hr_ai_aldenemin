@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HR AI — Настройки</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <span class="mark">H</span>
+        <div>HR AI</div>
+      </div>
+      <a class="nav" href="/">Вакансии</a>
+      <a class="nav active" href="settings.html">Настройки</a>
+      <a class="nav" href="account.html">Аккаунт и подписка</a>
+      <a class="nav" id="account-summary" href="account.html">Проверка аккаунта…</a>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <h1>Настройки</h1>
+        </div>
+      </header>
+      <section class="panel page-card">
+        <h2>Состояние приложения</h2>
+        <p id="status">Проверка…</p>
+        <button class="secondary" id="check">Проверить ещё раз</button>
+      </section>
+      <section class="panel page-card">
+        <h2>Мои данные и отчёты</h2>
+        <p>Скачайте архив с отчётами Word и резервной копией вакансий.</p>
+        <a class="source" href="/api/backup" download>Скачать архив</a>
+      </section>
+      <section class="panel page-card">
+        <h2>Конфиденциальность</h2>
+        <p>
+          Данные обрабатываются на сервере и доступны только вашему аккаунту. Храните скачанные
+          архивы в защищённом месте.
+        </p>
+      </section>
+    </main>
+    <script src="auth.js"></script>
+    <script src="settings.js"></script>
+  </body>
+</html>

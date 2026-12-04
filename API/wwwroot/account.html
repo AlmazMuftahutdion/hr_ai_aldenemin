@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HR AI — Аккаунт и подписка</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <span class="mark">H</span>
+        <div>HR AI</div>
+      </div>
+      <a class="nav" href="/">Вакансии</a>
+      <a class="nav" href="settings.html">Настройки</a>
+      <a class="nav active" href="account.html">Аккаунт и подписка</a>
+      <div class="sidebar-bottom" id="account-summary">Загрузка…</div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <h1>Аккаунт и подписка</h1>
+        </div>
+        <button class="secondary" id="logout">Выйти</button>
+      </header>
+      <section class="panel page-card">
+        <h2 id="account-name">Ваш аккаунт</h2>
+        <p id="account-login" class="muted"></p>
+        <h3 id="usage">Загрузка лимита…</h3>
+        <div class="usage-track"><div id="usage-bar"></div></div>
+        <p id="expiration" class="muted"></p>
+        <p id="over-limit" role="status"></p>
+      </section>
+      <div class="plan-grid">
+        <section class="panel page-card plan-card">
+          <div class="eyebrow">FREE</div>
+          <h2>Бесплатный</h2>
+          <div class="plan-price">0 ₽</div>
+          <p>До 5 сохранённых вакансий</p>
+          <p>Модель HR AI Lite</p>
+          <p id="free-current" class="muted"></p>
+        </section>
+        <section class="panel page-card plan-card premium-plan">
+          <div class="eyebrow">FULL</div>
+          <h2>Расширенный</h2>
+          <div class="plan-price">
+            99 ₽
+            <small>/ месяц</small>
+          </div>
+          <p>До 200 сохранённых вакансий</p>
+          <p>Модели HR AI Lite и Full</p>
+          <button class="primary" id="buy">Оформить на месяц</button>
+          <p class="muted">Разовая оплата без автоматического продления.</p>
+        </section>
+      </div>
+      <section class="panel page-card">
+        <h2>Платежи</h2>
+        <p class="muted">Подписка активируется после подтверждения платежа через ЮKassa.</p>
+        <div id="payments"></div>
+        <p id="billing-mode" class="muted"></p>
+        <p id="payment-message" role="status"></p>
+      </section>
+    </main>
+    <template id="payment-row-template">
+      <div class="payment-row">
+        <span data-payment-info></span>
+        <a class="source" data-payment-link hidden>Перейти к оплате</a>
+        <button class="secondary" data-payment-verify type="button" hidden>Проверить оплату</button>
+      </div>
+    </template>
+    <script src="auth.js"></script>
+    <script src="domTemplates.js"></script>
+    <script src="account.js"></script>
+  </body>
+</html>

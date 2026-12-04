@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>HR AI</title>
+  </head>
+  <body>
+    <header>
+      <span class="logo">H</span>
+      <strong>HR AI</strong>
+    </header>
+    <form id="login-form">
+      <label>
+        Логин
+        <input name="login" required autocomplete="username" />
+      </label>
+      <label>
+        Пароль
+        <input name="password" type="password" required autocomplete="current-password" />
+      </label>
+      <button type="submit">Войти в HR AI</button>
+    </form>
+    <p id="account-state"></p>
+    <button id="logout" hidden>Выйти</button>
+    <p>Откройте вакансию. При необходимости выделите текст перед сканированием.</p>
+    <button id="scan" disabled>Сканировать страницу</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <form id="preview" hidden>
+      <p id="method" class="hint"></p>
+      <label>
+        Название
+        <input name="title" required maxlength="300" />
+      </label>
+      <label>
+        Компания
+        <input name="company" maxlength="300" />
+      </label>
+      <div class="pair">
+        <label>
+          Зарплата
+          <input name="salary" maxlength="300" />
+        </label>
+        <label>
+          Опыт
+          <input name="experience" maxlength="300" />
+        </label>
+      </div>
+      <label>
+        Местоположение
+        <input name="location" maxlength="300" />
+      </label>
+      <label>
+        Навыки (через запятую)
+        <input name="skills" />
+      </label>
+      <label>
+        Описание
+        <textarea name="description" required maxlength="60000" rows="8"></textarea>
+      </label>
+      <p class="hint" id="source"></p>
+      <label class="confirm">
+        <input type="checkbox" required name="confirm" />
+        Проверил текст: это вакансия, лишних данных нет.
+      </label>
+      <button id="send" type="submit">Сохранить и сформировать отчёт</button>
+    </form>
+    <a href="http://localhost:5080/" target="_blank" rel="noopener">Открыть HR AI ↗</a>
+    <script src="server.js"></script>
+    <script src="extract.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

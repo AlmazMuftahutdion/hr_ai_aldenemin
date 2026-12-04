@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "HR AI — универсальный сканер",
+  "version": "3.0.0",
+  "description": "Импорт вакансий с открытой страницы в HR AI.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:5080/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HR AI"
+  }
+}

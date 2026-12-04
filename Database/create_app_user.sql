@@ -1,0 +1,4 @@
+-- В DBeaver: замените значение пароля, затем снимите комментарии с двух команд.
+-- CREATE USER IF NOT EXISTS 'hr_app'@'localhost' IDENTIFIED BY 'REPLACE_WITH_YOUR_PASSWORD';
+-- GRANT SELECT, INSERT, UPDATE, DELETE ON hr_ai_commercial.* TO 'hr_app'@'localhost';
+-- Если пользователь существует, используйте его текущий пароль или смените его отдельно.
